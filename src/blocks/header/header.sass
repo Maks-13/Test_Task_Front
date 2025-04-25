@@ -1,0 +1,278 @@
+@use '../../variables/variables.sass' as variable
+
+.header
+    font-family: "Roboto", sans-serif
+    font-optical-sizing: auto
+
+.header__container
+    display: grid
+    margin-left: 20px
+    grid-template-areas: "shop-logo shop-phone shop-phone" "ogetto-logo search-icon sideBlock-logo"
+    grid-template-columns: 50% 25% 25%
+    grid-template-rows: 40px 50px
+    align-items: center
+
+.header__logoShop
+    width: 100px
+    grid-area: shop-logo
+
+.header_oggetoLogo
+    grid-area: ogetto-logo
+    width: 40px
+    height: 40px
+
+.header__cross
+    position: absolute
+    right: 5px
+    top: 5px
+    width: 20px
+    height: 20px
+
+.header__listTechnologiesSideHeader
+    position: relative
+    display: flex
+    flex-direction: column
+    align-items: center
+    top: 25px
+    width: 100%
+    gap: 25px
+
+.form__button_changeSize
+    position: absolute
+    width: 25px
+    height: 25px
+    right: 3vw
+    top: 2px
+    background-color: white
+    border-width: 0px
+    cursor: pointer
+
+.header_shopPhone
+    grid-area: shop-phone
+    color: variable.$redElColor
+    font-weight: 700
+    font-size: 16px
+
+.header__searchIcon
+    width: 20px
+    height: 20px
+    grid-area: search-icon
+    justify-self: center
+
+.header__sideBlockLogo
+    display: flex
+    flex-direction: column
+    justify-content: space-evenly
+    width: 20px
+    height: 20px
+    grid-area: sideBlock-logo
+    justify-self: center
+
+.header__firstLineSideBlock,
+.header__secondLineSideBlock
+    width: 20px
+    height: 1px
+    border-style: solid
+    border-radius: 5px
+    border-width: 1px
+    background-color: black
+    border-color: black
+
+.header__container-laptopSearchRow
+    display: none
+
+.header__mobileSideHeader
+    position: absolute
+    top: 0
+    left: -50%
+    width: 50%
+    height: 100%
+    background-color: rgba(205, 209, 208)
+    z-index: 1000
+
+.header__mobileForm
+    display: flex
+    justify-content: center
+    position: relative
+    top: 50px
+    width: 100%
+
+.form_input_changeSize
+    width: 90%
+
+.header__mobileHref
+    color: red
+
+.header__href_black
+    color: black
+
+.mobileBlockHomePage,
+.mobileBlockAboutOrganization
+    text-align: center
+
+.mobileHomePage,
+.mobileServices,
+.mobileAboutOrganization
+    font-family: "Roboto", sans-serif
+    font-optical-sizing: auto
+    font-weight: 600
+    font-size: 18px
+    line-height: 24px
+    text-decoration: none
+    letter-spacing: 0.01em
+    color: red
+
+.mobileHeader__ul
+    position: relative
+    display: flex
+    width: 100%
+    height: 200px
+    flex-direction: column
+    align-items: center
+    justify-content: space-evenly
+    list-style-type: none
+
+@media (min-width: 385px )
+    .header__container
+        grid-template-columns: 60% 15% 25%
+
+@media (min-width:  470px)
+    .header__mobileSideHeader
+        display: none
+
+    .mobileBoxWithSideHeader
+        display: none
+
+    .header__container
+        position: relative
+        grid-template-areas: "shop-logo ogetto-logo shop-phone"
+        grid-template-rows: 50px
+        grid-template-columns: 40% 20% 40%
+        justify-items: center
+        margin-left: 0
+
+    .header_shopPhone
+        position: absolute
+        right: 20px
+
+    .header__logoShop
+        position: absolute
+        left: 20px
+
+    .header__sideBlockLogo
+        display: none
+
+    .header__searchIcon
+        display: none
+
+    .header__container-laptopSearchRow
+        display: flex
+        height: 33px
+        background-color: rgba(205, 209, 208)
+        align-items: center
+        gap: 9%
+
+    .header__listTechnologies
+        position: relative
+        display: flex
+        gap: 10px
+        font-size: 14px
+        left: 20px
+
+    .form__input
+        width: 120px
+        box-sizing: border-box
+        border-color: rgba(205, 209, 208)
+        border-style: solid
+        border-radius: 3px
+
+    .header__href
+        color: red
+
+    .header__href_black
+        color: black
+        text-decoration: none
+
+    .form
+        position: absolute
+        right: 20px
+
+    .form__button
+        position: absolute
+        width: 25px
+        height: 25px
+        right: 2px
+        top: 2px
+        background-color: white
+        border-width: 0px
+        cursor: pointer
+
+@media (min-width:  665px)
+    .form__input
+        width: auto
+
+@media (min-width:  769px)
+
+    .header__container-laptopSearchRow
+        position: absolute
+        left: 0
+        right: 0
+
+    .header__logoShop
+        left: 0
+
+    .header__listTechnologies
+        left: 100px
+
+    .header_shopPhone
+        right: 0
+
+    .form
+        right: 100px
+
+@media (min-width: 1600px)
+
+    .header__container
+        grid-template-rows: 90px
+
+    .header__container
+        height: 90px
+
+    .header__logoShop
+        width: 200px
+
+    .header_oggetoLogo
+        width: 80px
+        height: 80px
+
+    .header_shopPhone
+        font-weight: 700
+        font-size: 30px
+
+    .header__container-laptopSearchRow
+        height: 100px
+
+    .header__listTechnologies
+        font-size: 30px
+        gap: 40px
+
+    .form__input
+        width: 400px
+        height: 80px
+        font-size: 30px
+
+    .form_searchLogo
+        width: 40px
+        height: 40px
+
+    .form__button
+        width: 70px
+        height: 70px
+        line-height: 20px
+
+@media (min-width: 2283px)
+    .header__listTechnologies
+        left: 200px
+
+    .form
+        right: 200px

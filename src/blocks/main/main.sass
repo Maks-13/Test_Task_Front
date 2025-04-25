@@ -1,0 +1,250 @@
+.main
+    margin-top: 10px
+    display: flex
+    flex-direction: column
+    align-items: center
+    gap: 13px
+    font-family: "Roboto", sans-serif
+    font-optical-sizing: auto
+
+.article__container_additionalInfo
+    margin-top: 13px
+    display: flex
+    flex-direction: column
+    align-items: center
+    gap: 13px
+
+.main__article
+    display: flex
+    flex-direction: column
+    align-items: center
+
+.breadCrumbs
+    color: red
+
+.main__breadCrumbs-ul
+    display: flex
+    gap: 3px
+    text-decoration: none
+    font-size: 13px
+
+.main__breadCrumbs-ul li:nth-child(2n)
+    color: black
+
+.breadCrumbs__href
+    color: red
+
+.breadCrumbs__href_black
+    color: black
+
+.main__tschirt-name
+    font-weight: 1000
+    font-size: 22px
+
+.main__tschirt-composition
+    text-align: center
+    font-weight: 300
+    font-size: 13px
+
+.main__tschirt-price
+    color: red
+    text-align: center
+    font-weight: 900
+    font-size: 18px
+    line-height: 20px
+
+.tschirt-size, .main__color
+    font-weight: 300
+
+.main__tschirt-size, .main__color
+    display: flex
+    flex-direction: column
+    align-items: center
+    width: 200px
+
+.tschirt-size__size-header, .main__color-header
+    font-size: 14px
+
+.tschirt-sizes__container, .main__colors-container
+    display: flex
+    justify-content: space-evenly
+    width: 100%
+
+.tschirt-size__S-button,
+.tschirt-size__M-button,
+.tschirt-size__L-button,
+.main__white-button,
+.main__yellow-button,
+.main__gray-button
+    display: block
+    width: 45px
+    height: 45px
+    border: 1px solid #ccc
+    background: white
+    cursor: pointer
+
+.tschirt-size__M-button
+    border-color: red
+    border-width: 2px
+
+.main__white-button
+    background-color: white
+    border-color: red
+    border-width: 2px
+
+.main__yellow-button
+    background-color: rgb(235, 228, 114)
+
+.main__gray-button
+    background-color: rgba(179, 189, 164)
+
+.main__purchase-button
+    margin-top: 5px
+    width: 150px
+    height: 50px
+    border: 1px solid #ccc
+    background-color: rgba(209, 25, 37)
+    color: white
+
+.main__heart
+    display: flex
+    gap: 10px
+
+.main__heart-img
+    display: inline
+    width: 20px
+    height: 20px
+
+.main__heart-signature
+    color: gray
+
+@media (min-width: 470px)
+    .article__tshirtPhoto
+        width: 70%
+        height: 70%
+
+@media (min-width: 769px)
+    .main
+        margin-top: 50px
+        margin-bottom: 65px
+
+    .article__tshirtPhoto
+        width: 60%
+        height: 80%
+
+    .main__article
+        display: flex
+        flex-direction: row
+        position: relative
+        gap: 40px
+        width: 100%
+
+    .main__breadCrumbs
+        position: relative
+        align-self: flex-start
+        left: 0px
+
+    .main__tschirt-composition
+        text-align: justify
+
+    .article__container_additionalInfo
+        display: flex
+        flex-direction: column
+        width: 300px
+        height: 400px
+        align-items: flex-start
+
+    .tschirt-sizes__container
+        gap: 10px
+        justify-content: unset
+
+    .main__colors-container
+        gap: 10px
+        justify-content: unset
+
+    .main__tschirt-size
+        align-items: flex-start
+
+    .main__color
+        align-items: flex-start
+
+    .article__container_additionalInfo
+        margin-top: 0px
+
+@media (min-width:  907px)
+    .article__container_additionalInfo
+        align-self: flex-start
+
+@media (min-width: 1600px)
+
+    .main
+        margin-top: 140px
+        margin-bottom: 65px
+
+    .main__article
+        gap: 150px
+
+    .article
+        height: 870px
+
+    .article__tshirtPhoto
+        width: 60%
+        height: 100%
+
+    .article__container_additionalInfo
+        gap: 30px
+        width: 80%
+        height: 80%
+
+    .main__breadCrumbs-ul
+        font-size: 30px
+
+    .main__tschirt-name
+        font-size: 40px
+
+    .main__tschirt-composition,
+    .main__color-header,
+    .main__tschirt-price,
+    .tschirt-size__size-header
+        font-size: 30px
+        hyphens: auto
+
+    .tschirt-sizes__container,
+    .main__colors-container
+        width: 300px
+
+    .tschirt-size__S-button, .tschirt-size__M-button, .tschirt-size__L-button, .main__white-button, .main__yellow-button, .main__gray-button
+        display: block
+        width: 200px
+        height: 100px
+        border: 1px solid #ccc
+        background: white
+        cursor: pointer
+        font-size: 30px
+
+    .main__purchase-button
+        width: 290px
+        height: 100px
+        font-size: 30px
+
+    .main__heart-img
+        width: 40px
+        height: 40px
+
+    .main__heart-signature
+        font-size: 30px
+
+    .tschirt-size__M-button
+        border-color: red
+        border-width: 2px
+
+    .main__white-button
+        background-color: white
+        border-color: red
+        border-width: 2px
+
+    .main__yellow-button
+        background-color: yellow
+
+    .main__gray-button
+        background-color: gray

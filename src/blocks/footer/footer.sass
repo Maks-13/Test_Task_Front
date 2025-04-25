@@ -1,0 +1,413 @@
+@use '../../variables/variables.sass' as variable
+
+.footer
+    background-color: rgba(205, 209, 208)
+    font-family: "Roboto", sans-serif
+    font-optical-sizing: auto
+    height: 640px
+
+.footer__bigContainer
+    display: flex
+    flex-direction: column
+    gap: 20px
+    margin-top: 10px
+
+.footer__container
+    margin-left: 15px
+    margin-top: 20px
+
+.footer__support-nav,
+.footer_company-nav
+    padding-top: 10px
+
+.footer__service-support
+    font-weight: 700
+
+.footer__support-ul
+    display: grid
+    grid-template-areas: "place-order payment-method" "order-refund sales-rules" "public-offer funds-refund" "delivery answers-questions"
+    font-size: 12px
+    height: 120px
+    grid-template-columns: 46% 54%
+    grid-template-rows: 33px 33px 33px
+
+.footer__place-order
+    grid-area: place-order
+
+.footer__order-refund
+    grid-area: order-refund
+
+.footer__public-offer
+    grid-area: public-offer
+
+.footer__delivery
+    grid-area: delivery
+
+.footer__payment-method
+    grid-area: payment-method
+
+.footer__sales-rules
+    grid-area: sales-rules
+
+.footer__funds-refund
+    grid-area: funds-refund
+
+.footer__answers-questions
+    grid-area: answers-questions
+
+.footer__place-order-href,
+.footer__order-refund-href,
+.footer__public-offer-href,
+.footer__delivery-href,
+.footer__payment-method-href,
+.footer__sales-rules-href,
+.footer__funds-refund-href,
+.footer__answers-questions-href,
+.footer__aboutUs-href,
+.footer__contacts-href,
+.footer__vacancies-href,
+.footer__certificates-href,
+.footer__advantages-href,
+.footer__discounts-href,
+.footer__partners-href
+    text-decoration: none
+    color: black
+
+.footer__container-company
+    margin-left: 15px
+
+.footer__company
+    font-weight: 700
+
+.footer__company-ul
+    display: grid
+    grid-template-areas: "aboutUs certificates" "contacts advantages" "vacancies discounts" "partners auto"
+    font-size: 12px
+    height: 120px
+    grid-template-columns: 46% 54%
+    grid-template-rows: 33px 33px 33px
+
+.footer__aboutUs
+    grid-area: aboutUs
+
+.footer__contacts
+    grid-area: contacts
+
+.footer__vacancies
+    grid-area: vacancies
+
+.footer__partners
+    grid-area: partners
+
+.footer__certificates
+    grid-area: certificates
+
+.footer__advantages
+    grid-area: advantages
+
+.footer__discounts
+    grid-area: discounts
+
+.footer__container-promotions
+    display: flex
+    gap: 10px
+    align-items: center
+    margin-left: 15px
+
+.footer__freeDelivery-logo
+    width: 30px
+    height: 30px
+
+.footer_freeDelivery-text,
+.footer_samples-text,
+.footer_gifts-text
+    font-size: 12px
+
+.footer__samples-logo
+    width: 20px
+    height: 20px
+
+.footer__container-samples
+    display: flex
+    gap: 10px
+    align-items: center
+    margin-left: 25px
+    height: 30px
+
+.footer__container-gifts
+    display: flex
+    gap: 10px
+    align-items: center
+    margin-left: 30px
+    height: 30px
+
+.footer__cup-logo
+    width: 15px
+    height: 15px
+
+.footer__container-socialNetworks
+    display: flex
+    gap: 50px
+    justify-content: center
+
+.footer__facebook-logo,
+.footer__twitter-logo,
+.footer__instagram-logo
+    width: 30px
+    height: 30px
+
+.hr
+    position: relative
+    top: 20px
+    width: 98%
+    background-color: white
+    color: green
+
+.footer__container-yearsAndStoreDescription
+    position: relative
+    top: 40px
+    margin-left: 5px
+
+.footer__yearsAndStoreDescription
+    text-align: justify
+    font-size: 12px
+    width: 98%
+    hyphens: auto
+
+@media (min-width: 385px) and (max-width: 768px)
+    .footer__bigContainer
+        justify-content: center
+        align-items: center
+
+    .footer__container,
+    .footer__container-company
+        margin-left: 0
+
+    .footer__support-nav,
+    .footer_company-nav
+        text-align: center
+
+    .footer__support-ul
+        grid-template-rows: 33px 33px 38px
+
+    .footer__company-ul
+        grid-template-columns: 119.9px 140.75px
+
+    .footer__container-promotions,
+    .footer__container-samples,
+    .footer__container-gifts
+        margin-left: 0
+        justify-content: center
+
+    .footer__company
+        text-align: center
+
+    .footer__service-support
+        text-align: center
+
+@media (min-width: 769px)
+    .footer
+        height: 300px
+        margin-left: -100px
+        margin-right: -100px
+
+    .footer__bigContainer
+        flex-direction: row
+        gap: 17px
+        justify-content: space-evenly
+
+    .footer__container
+        width: 300px
+        height: 50px
+
+    .footer__container-achievements-list
+        display: flex
+        flex-direction: column
+        margin-top: 20px
+        gap: 10px
+
+    .footer__container-socialNetworks
+        gap: 20px
+
+    .footer__container-company
+        margin-top: 20px
+
+    .footer__support-ul
+        grid-template-rows: 20px 20px 20px
+        width: 300px
+
+    .footer__company-ul
+        grid-template-rows: 20px 20px 20px
+
+    .hr
+        top: 17px
+
+    .footer__container-yearsAndStoreDescription
+        top: 34px
+
+    .footer__container-socialNetworks
+        flex-direction: column
+
+@media (min-width: 907px)
+    .footer__container-socialNetworks
+        flex-direction: column
+
+    .footer__container
+        position: relative
+        margin-left: 0
+
+@media (min-width: 1600px)
+
+    .footer__bigContainer
+        flex-wrap: wrap
+        font-size: 25px
+        padding-top: 50px
+
+    .footer
+        height: 700px
+
+    .footer__container-achievements-list
+        gap: 25px
+
+    .footer__container-samples,
+    .footer__container-gifts,
+    .footer__container-promotions
+        height: 60px
+
+    .footer__support-ul
+        font-size: 20px
+        grid-template-rows: 60px 60px 60px
+        grid-template-columns: 200px 200px
+
+    .footer__company-ul
+        font-size: 20px
+        grid-template-rows: 60px 60px 60px
+        grid-template-columns: 200px 200px
+
+    .footer__freeDelivery-logo
+        width: 60px
+        height: 60px
+
+    .footer__samples-logo
+        width: 40px
+        height: 40px
+
+    .footer__cup-logo
+        width: 30px
+        height: 30px
+
+    .footer_freeDelivery-text
+        font-size: 20px
+
+    .footer_samples-text
+        font-size: 20px
+
+    .footer_gifts-text
+        font-size: 20px
+
+    .footer__container-company
+        width: 400px
+
+    .footer__container
+        width: 400px
+
+    .footer__container-yearsAndStoreDescription
+        top: 170px
+
+    .footer__yearsAndStoreDescription
+        font-size: 20px
+
+    .hr
+        top: 130px
+
+    .footer__facebook-logo
+        width: 40px
+        height: 40px
+
+    .footer__twitter-logo
+        width: 40px
+        height: 40px
+
+    .footer__instagram-logo
+        width: 40px
+        height: 40px
+
+    .footer__yearsAndStoreDescription
+        margin-left: 1%
+
+@media (min-width: 2000px)
+
+    .footer__bigContainer
+        flex-wrap: wrap
+        font-size: 30px
+        padding-top: 50px
+
+    .footer
+        height: 700px
+
+    .footer__container-achievements-list
+        gap: 20px
+
+    .footer__container-samples,
+    .footer__container-gifts,
+    .footer__container-promotions
+        height: 60px
+
+    .footer__support-ul
+        font-size: 30px
+        grid-template-rows: 60px 60px 60px
+        grid-template-columns: 350px 400px
+
+    .footer__company-ul
+        font-size: 30px
+        grid-template-rows: 60px 60px 60px
+        grid-template-columns: 200px 400px
+
+    .footer__freeDelivery-logo
+        width: 60px
+        height: 60px
+
+    .footer__samples-logo
+        width: 40px
+        height: 40px
+
+    .footer__cup-logo
+        width: 30px
+        height: 30px
+
+    .footer_freeDelivery-text
+        font-size: 30px
+
+    .footer_samples-text
+        font-size: 30px
+
+    .footer_gifts-text
+        font-size: 30px
+
+    .footer__container-company
+        width: 400px
+
+    .footer__container
+        width: 750px
+
+    .footer__container-yearsAndStoreDescription
+        top: 170px
+
+    .footer__yearsAndStoreDescription
+        font-size: 30px
+
+    .footer__facebook-logo
+        width: 60px
+        height: 60px
+
+    .footer__twitter-logo
+        width: 60px
+        height: 60px
+
+    .footer__instagram-logo
+        width: 60px
+        height: 60px
+
+@media (min-width: 2283px)
+    .footer
+        margin: 0 -200px 0 -200px

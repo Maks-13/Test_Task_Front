@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <title>Футболка Alien technology</title>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Футболка Alien technology">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./src/blocks/footer/footer.sass" />
+  <link rel="stylesheet" href="./src/blocks/main/main.sass" />
+  <link rel="stylesheet" href="./src/zeroingStyles/zeroingStyles.sass" />
+  <link rel="stylesheet" href="./src/blocks/header/header.sass" />
+  <link rel="stylesheet" href="./src/index.sass" />
+  <script defer src="./src/blocks/main/main.js"></script>
+  <script defer src="./src/blocks/header/header.js"></script>
+</head>
+
+<body id="body">
+  <div class="container">
+    <header class="header">
+      <div id="mobileSideHeader" class="header__mobileSideHeader">
+        <img alt="Крестик" id="cross" class="header__cross" src="./src/assets/images/cross.svg" />
+        <nav>
+          <ul class="header__listTechnologiesSideHeader">
+            <li><a class="header__mobileHref header__href_black" href="https://lisp-lang.org/">LISP</a></li>
+            <li><a class="header__mobileHref" href="https://ocaml.org/">OCaml</a></li>
+            <li><a class="header__mobileHref" href="https://www.javascript.com/">JavaScript</a></li>
+            <li><a class="header__mobileHref" href="https://www.python.org/">Python</a></li>
+            <li><a class="header__mobileHref" href="https://www.php.net/">PHP</a></li>
+          </ul>
+        </nav>
+        <form class="form header__mobileForm">
+          <input class="form__input form_input_changeSize">
+          <button class="form__button form__button_changeSize"><img alt="Кнопка поиска"
+              src="./src/assets/images/search.svg"></button>
+        </form>
+      </div>
+      <div class="header__container">
+        <img alt="Логотип магазина" class="header__logoShop" src="./src/assets/images/the_shop_logo.svg" />
+        <div class="header_oggetoLogo"><img src="./src/assets/images/oggetto_logo.svg" /></div>
+        <div class="header_shopPhone">+7 (812) 2•12•85•06</div>
+        <img alt="Кнопка поиска" class="header__searchIcon" src="./src/assets/images/search.svg" />
+        <div id="mobileBoxWithSideHeader" class="header__sideBlockLogo">
+          <div class="header__firstLineSideBlock"></div>
+          <div class="header__secondLineSideBlock"></div>
+        </div>
+      </div>
+      <div class="header__container-laptopSearchRow">
+        <nav>
+          <ul class="header__listTechnologies">
+            <li><a class="header__href_black" href="https://lisp-lang.org/">LISP</a></li>
+            <li><a class="header__href" href="https://ocaml.org/">OCaml</a></li>
+            <li><a class="header__href" href="https://www.javascript.com/">JavaScript</a></li>
+            <li><a class="header__href" href="https://www.python.org/">Python</a></li>
+            <li><a class="header__href" href="https://www.php.net/">PHP</a></li>
+          </ul>
+        </nav>
+        <form class="form">
+          <input class="form__input">
+          <button class="form__button"><img class="form_searchLogo" alt="Кнопка поиска"
+              src="./src/assets/images/search.svg"></button>
+        </form>
+      </div>
+    </header>
+    <main class="main">
+      <nav class="breadCrumbs main__breadCrumbs">
+        <ul class="main__breadCrumbs-ul">
+          <li><a class="breadCrumbs__href" href="#">USP</a></li>
+          <li>/</li>
+          <li><a class="breadCrumbs__href" href="#">Одежда</a></li>
+          <li>/</li>
+          <li><a class="breadCrumbs__href_black" href="#">Футболки</a></li>
+        </ul>
+      </nav>
+      <article class="article main__article">
+        <img alt="Изображение человека в майке" class="article__tshirtPhoto" src="/tshirt_white.jpg" />
+        <div class="article__container_additionalInfo">
+          <h1 class="main__tschirt-name">Футболка Alien Technology</h1>
+          <p class="main__tschirt-composition">Состав: 100% хлопок, динамическая типизация, польская нотация.
+            Производство:
+            Россия.</p>
+          <div class="main__tschirt-price">1500₽</div>
+          <div class="tschirt-size main__tschirt-size">
+            <header class="tschirt-size__size-header">Размер:</header>
+            <div class="tschirt-sizes__container">
+              <button class="tschirt-size__S-button">S</button>
+              <button class="tschirt-size__M-button">M</button>
+              <button class="tschirt-size__L-button">L</button>
+            </div>
+          </div>
+          <div class="main__color">
+            <header class="main__color-header">Цвет:</header>
+            <div class="main__colors-container">
+              <button class="main__white-button" data-color="white"></button>
+              <button class="main__yellow-button" data-color="yellow"></button>
+              <button class="main__gray-button" data-color="gray"></button>
+            </div>
+          </div>
+          <button class="main__purchase-button">Купить</button>
+          <div class="main__heart">
+            <img alt="Иконка сердечка" class="main__heart-img" src="./src/assets/images/samples.svg" />
+            <p class="main__heart-signature">Отложить на потом</p>
+          </div>
+        </div>
+      </article>
+    </main>
+    <footer class="footer">
+      <div class="footer__bigContainer">
+        <div class="footer__container">
+          <header class="footer__service-support">Сервис и поддержка</header>
+          <nav class="footer__support-nav">
+            <ul class="footer__support-ul">
+              <li class="footer__place-order"><a class="footer__place-order-href" href="#">Как сделать заказ</a></li>
+              <li class="footer__order-refund"><a class="footer__order-refund-href" href="#">Возврат товара</a></li>
+              <li class="footer__public-offer"><a class="footer__public-offer-href" href="#">Публичная оферта</a></li>
+              <li class="footer__delivery"><a class="footer__delivery-href" href="#">Доставка</a></li>
+              <li class="footer__payment-method"><a class="footer__payment-method-href" href="#">Способы оплаты</a></li>
+              <li class="footer__sales-rules"><a class="footer__sales-rules-href" href="#">Правила продажи</a></li>
+              <li class="footer__funds-refund"><a class="footer__funds-refund-href" href="#">Возврат денежных
+                  средств</a>
+              </li>
+              <li class="footer__answers-questions"><a class="footer__answers-questions-href" href="#">Вопросы и
+                  ответы</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+        <div class="footer__container-company">
+          <header class="footer__company">О компании</header>
+          <nav class="footer_company-nav">
+            <ul class="footer__company-ul">
+              <li class="footer__aboutUs"><a class="footer__aboutUs-href" href="#">О нас</a></li>
+              <li class="footer__contacts"><a class="footer__contacts-href" href="#">Контакты</a></li>
+              <li class="footer__vacancies"><a class="footer__vacancies-href" href="#">Вакансии</a></li>
+              <li class="footer__partners"><a class="footer__partners-href" href="#">Партнерам</a></li>
+              <li class="footer__certificates"><a class="footer__certificates-href" href="#">Сертификаты</a></li>
+              <li class="footer__advantages"><a class="footer__advantages-href" href="#">Преимущества</a></li>
+              <li class="footer__discounts"><a class="footer__discounts-href" href="#">Наши скидки</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="footer__container-achievements-list">
+          <div class="footer__container-promotions">
+            <img alt="Иконка доставки" class="footer__freeDelivery-logo" src="./src/assets/images/delivery.svg" />
+            <p class="footer_freeDelivery-text">бесплатная доставка от 4000 ₽</p>
+          </div>
+          <div class="footer__container-samples">
+            <img alt="Иконка сердечка" class="footer__samples-logo" src="./src/assets/images/samples.svg" />
+            <p class="footer_samples-text">пробники в подарок при каждой покупке</p>
+          </div>
+          <div class="footer__container-gifts">
+            <img alt="Иконка кубка" class="footer__cup-logo" src="./src/assets/images/cup.svg" />
+            <p class="footer_gifts-text">акции и подарки за покупку</p>
+          </div>
+        </div>
+        <div class="footer__container-socialNetworks">
+          <a href="https://www.facebook.com/"><img alt="Иконка Facebook" class="footer__facebook-logo"
+              src="./src/assets/images/facebook.svg"></a>
+          <a href="https://twitter.com"><img alt="Иконка Twitter" class="footer__twitter-logo"
+              src="./src/assets/images/twitter.svg"></a>
+          <a href="https://www.instagram.com"><img alt="Иконка Instagram" class="footer__instagram-logo"
+              src="./src/assets/images/instagram.svg"></a>
+        </div>
+      </div>
+      <hr class="hr">
+      <div class="footer__container-yearsAndStoreDescription">
+        <p class="footer__yearsAndStoreDescription">2005-2017 © 7h35h0p.ru — модный интернет-магазин одежды, обуви и
+          аксессуаров.<br>Все права защищены.
+          Доставка
+          по всей России!</p>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>
