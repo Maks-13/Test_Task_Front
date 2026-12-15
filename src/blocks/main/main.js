@@ -7,9 +7,9 @@ document.addEventListener("DOMContentLoaded", function () {
     let prevSizeButtonWithColor = sizeButtonM;
     let prevPhotoButtonWithColor = whitePhotoButton;
     const photoSrc = {
-        white: "/tshirt_white.jpg",
-        yellow: "/tshirt_yellow.jpg",
-        gray: "/tshirt_green.jpg"
+        white: "./public/tshirt_white.jpg",
+        yellow: "./public/tshirt_yellow.jpg",
+        gray: "./public/tshirt_green.jpg"
     };
 
     for (let i = 0; i < buttonCollection.length; i++) {
