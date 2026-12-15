@@ -1,1 +1,1 @@
-import "./zeroingStyles/zeroingStyles.sass"
+import "./zeroingStyles/zeroingStyles.css"
