@@ -41,12 +41,12 @@ jobs:
         run: npm install -g sass
       - name: Компиляция Sass в CSS
         run: |
-          sass src/index.sass --style=compressed --no-source-map
-          sass src/zeroingStyles/zeroingStyles.sass --style=compressed --no-source-map
-          sass src/variables/variables.sass --style=compressed --no-source-map
-          sass src/blocks/footer/footer.sass --style=compressed --no-source-map
-          sass src/blocks/header/header.sass --style=compressed --no-source-map
-          sass src/blocks/main/main.sass --style=compressed --no-source-map
+          sass src/index.sass src/index.css --style=compressed --no-source-map
+          sass src/zeroingStyles/zeroingStyles.sass src/zeroingStyles/zeroingStyles.css --style=compressed --no-source-map
+          sass src/variables/variables.sass src/variables/variables.css --style=compressed --no-source-map
+          sass src/blocks/footer/footer.sass src/blocks/footer/footer.css --style=compressed --no-source-map
+          sass src/blocks/header/header.sass src/blocks/header/header.css --style=compressed --no-source-map
+          sass src/blocks/main/main.sass src/blocks/main/main.css --style=compressed --no-source-map
 
 
   # Deployment job
